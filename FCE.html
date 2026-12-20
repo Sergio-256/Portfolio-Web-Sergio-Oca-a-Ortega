@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fundación FCE | Sergio Ocaña Ortega</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="nav" aria-label="Principal">
+        <div>
+            <strong>Sergio Ocaña Ortega</strong>
+            <a href="index.html">Inicio</a>
+            <a href="DeliGo.html">DeliGo</a>
+            <a href="FCE.html" aria-current="page">FCE</a>
+        </div>
+    </nav>
+    <header class="hero">
+        <div class="in">
+            <div>
+                <h1>La FCE
+                    <img class="logo" src="img\FCE\FCElogotipo.png" alt="Logotipo de la FCE">
+                </h1>
+                <p>Proyecto de clase: aplicación sencilla que combina Java, JavaFX y SQL, de temática libre.</p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h2>Proyecto escolar y personal</h2>
+            <p>La aplicación se basa en la FCE (Fundación Contra Espíritus), un proyecto personal que creé en 2020
+                inspirado en la Fundación SCP. Se trata de una organización secreta que captura criaturas y objetos de
+                nivel multiversal que rompen las leyes físicas de su universo.</p>
+            <p>Se puede acceder como trabajador de alto rango o como CEO, y consultar los especímenes. El CEO dispone de
+                funcionalidades adicionales.</p>
+        </section>
+        <section>
+            <h2>Inicio: introducción de datos</h2>
+            <div class="capturas">
+                <figure><img src="img\FCE\FCEinicial.png"
+                        alt="Pantalla de entrada de la aplicación">
+                    <figcaption>Pantalla de entrada, donde se introducen los datos como trabajador o CEO. Incluye
+                        niveles de seguridad para evitar errores.</figcaption>
+                </figure>
+                <figure><img src="img\FCE\FCEerrormayor.png" alt="Pantalla de error mayor">
+                    <figcaption>Pantalla de error mayor: si se introducen los datos incorrectamente, no es posible salir
+                        de ella, para transmitir una sensación de secretismo y peligro.</figcaption>
+                </figure>
+            </div>
+        </section>
+        <section>
+            <h2>Acceso como empleado</h2>
+            <div class="capturas">
+                <figure><img src="img\FCE\FCEvistaFCE.png"
+                        alt="Listado de especímenes">
+                    <figcaption>Permite visualizar todos los especímenes de la FCE y las residencias repartidas por el
+                        mundo.</figcaption>
+                </figure>
+                <figure><img src="img\FCE\FCEvistaresidencias.png"
+                        alt="Listado de residencias">
+                    <figcaption>Vista complementaria de las residencias.</figcaption>
+                </figure>
+                <figure><img src="img\FCE\FCEcambiardatos.png"
+                        alt="Modificación de datos del usuario">
+                    <figcaption>Permite cambiar los datos personales, siempre que se introduzcan correctamente los datos
+                        anteriores. La nueva contraseña debe tener más de 5 caracteres. Si se cancela la operación, los
+                        datos introducidos se descartan.</figcaption>
+                </figure>
+            </div>
+        </section>
+        <section>
+            <h2>Acceso como CEO</h2>
+            <figure><img src="img\FCE\FCEactualizarFCE.png" alt="Panel de gestión del CEO">
+                <figcaption>Panel de gestión de especímenes.</figcaption>
+            </figure>
+            <h3>Acciones disponibles con los especímenes</h3>
+            <ul class="lista">
+                <li><strong>Buscar:</strong> al introducir un número y pulsar «Buscar», si el espécimen existe, el resto
+                    de los datos se rellenan automáticamente.</li>
+                <li><strong>Guardar:</strong> tras buscar un espécimen y modificar sus datos, al pulsar «Guardar» se
+                    actualizan, siempre que se haya cambiado algún dato.</li>
+                <li><strong>Crear:</strong> permite añadir un espécimen nuevo. Se deben rellenar todos los datos, y
+                    estos no pueden ser exactamente iguales a los de un espécimen existente.</li>
+            </ul>
+            <div class="capturas">
+                <figure><img src="img\FCE\FCEeliminarFCE.png"
+                        alt="Proceso de borrado de un espécimen">
+                    <figcaption>Permite borrar un espécimen cuyo número exista. Como medida de seguridad, aparecen hasta
+                        3 alertas que deben aceptarse para completar el borrado.</figcaption>
+                </figure>
+                <figure><img src="img\FCE\FCElistatrabajadores.png"
+                        alt="Gestión de datos de la base de datos">
+                    <figcaption>Permite visualizar y modificar el resto de los datos de especímenes, empleados y
+                        residencias existentes en la base de datos.</figcaption>
+                </figure>
+            </div>
+        </section>
+        <section>
+            <h2>Base de datos</h2>
+            <p>Base de datos sencilla, pero funcional y bien conectada.</p>
+            <div class="capturas">
+                <figure><img src="img\FCE\FCEtablaFCE.png" alt="Tabla de especímenes">
+                    <figcaption>Tabla FCE: almacena todos los especímenes con su nombre, descripción, características,
+                        nivel de peligro y debilidades.</figcaption>
+                </figure>
+                <figure><img src="img\FCE\FCEtablaresidencias.png" alt="Tabla de residencias">
+                    <figcaption>Tabla de residencias: muestra su número, empleados y dirección.</figcaption>
+                </figure>
+                <figure><img src="img\FCE\FCEtablatrabajadores.png" alt="Tabla de trabajadores">
+                    <figcaption>Contiene su nombre y contraseña, dirección, contactos y datos personales variados.</figcaption>
+                </figure>
+            </div>
+        </section>
+        <p style="margin-top:2rem"><a href="index.html">← Volver al inicio</a></p>
+    </main>
+    <footer>© Sergio Ocaña Ortega</footer>
+</body>
+
+</html>
